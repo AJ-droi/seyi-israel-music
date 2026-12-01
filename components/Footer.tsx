@@ -1,4 +1,4 @@
-import { nav, services, site } from "@/content/site";
+import { footerNav, services, site } from "@/content/site";
 
 export default function Footer() {
   const socials = site.socials.filter((s) => s.href);
@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="footer-cols">
           <div>
             <h2 className="footer-h">Navigation</h2>
-            <ul>{nav.map((l) => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}</ul>
+            <ul>{footerNav.map((l) => <li key={l.href}><a href={l.href}>{l.label}</a></li>)}</ul>
           </div>
           <div>
             <h2 className="footer-h">What We Do</h2>
@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
         <p className="footer-word" aria-hidden="true">Seyi Israel</p>
         <div className="footer-bottom">
-          <span>© {new Date().getFullYear()} {site.name}. Registered in England and Wales.</span>
+          <span>© {new Date().getFullYear()} {site.name}. Registered in England and Wales, company no. {site.companyNumber}.</span>
           <span className="footer-legal">
             <a href="/privacy">Privacy Notice</a>
             <a href="#">Back to top ↑</a>

@@ -18,7 +18,7 @@ export const privacy = {
         "Seyi Israel Music Ltd is the controller of the personal information described in this notice. This means we decide how and why it is used.",
         [
           "Registered office: 18 Selborne Street, Derby DE24 8WF, United Kingdom",
-          "Company number: [add once registered]",
+          "Company number: 17103741 (registered in England and Wales)",
           "Email: {email}",
         ],
         "If you have any questions about this notice or how we handle your information, please contact us using the details above.",

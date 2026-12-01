@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_GB",
     siteName: site.name,
-    // TODO: add images: ["/og.png"] (1200×630) and metadataBase once the domain is live
+    // TODO: once the domain is live, set metadataBase and add images: ["/og.png"] (public/og.png is ready, 1200×630)
   },
 };
 

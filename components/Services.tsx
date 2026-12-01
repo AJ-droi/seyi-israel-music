@@ -38,6 +38,9 @@ export default function Services() {
             </li>
           ))}
         </ol>
+        <div className="section-more">
+          <a href="/services" className="btn btn-light">Explore all services <Arrow /></a>
+        </div>
       </div>
     </section>
   );

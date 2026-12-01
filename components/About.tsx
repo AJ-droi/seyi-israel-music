@@ -1,5 +1,6 @@
 import Label from "./Label";
 import Photo from "./Photo";
+import Listen from "./Listen";
 import { about } from "@/content/site";
 
 export default function About() {
@@ -10,23 +11,29 @@ export default function About() {
           <Label text={about.label} />
           <h2 className="h-lead reveal">{about.lead}</h2>
         </div>
+        <dl className="stats reveal">
+          {about.stats.map((s) => (
+            <div key={s.label}><dt>{s.label}</dt><dd>{s.value}</dd></div>
+          ))}
+        </dl>
         <div className="about-grid">
           <figure className="about-photo reveal">
             <Photo file="seyi-israel.jpg" alt="Portrait of Seyi Israel" />
             <figcaption>
-              <strong>{about.founder.name}</strong>
+              <strong><a href={about.founder.href}>{about.founder.name} <span aria-hidden="true">→</span></a></strong>
               <span>{about.founder.role}</span>
             </figcaption>
           </figure>
           <div className="about-copy reveal">
             <p className="p-lg">{about.body}</p>
+            <p>{about.history}</p>
             <p>{about.platform}</p>
             <ul className="tags" aria-label="Areas of work">
               {about.tags.map((t) => (
                 <li key={t} className="tag">{t}</li>
               ))}
             </ul>
-            <a href="#services" className="btn btn-dark">What We Do <Arrow /></a>
+            <Listen />
           </div>
         </div>
       </div>

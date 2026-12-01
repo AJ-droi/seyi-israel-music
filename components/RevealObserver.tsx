@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 // Fades in every element with the "reveal" class as it scrolls into view.
 export default function RevealObserver() {
+  const pathname = usePathname();
   useEffect(() => {
     document.documentElement.classList.add("js");
     const els = document.querySelectorAll<HTMLElement>(".reveal:not(.in)");
@@ -23,6 +25,6 @@ export default function RevealObserver() {
     );
     els.forEach((el) => io.observe(el));
     return () => io.disconnect();
-  }, []);
+  }, [pathname]);
   return null;
 }

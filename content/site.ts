@@ -11,13 +11,15 @@ export const site = {
   },
   location: { label: "Derby, UK", timeZone: "Europe/London" },
   address: ["18 Selborne Street", "Derby DE24 8WF", "United Kingdom"],
+  companyNumber: "17103741", // Companies House
+
   // TODO: add the client's email and phone. Empty values are hidden on the page.
   email: "",
   phone: "",
   // TODO: add real links. Entries with an empty href are hidden.
   socials: [
-    { label: "YouTube", href: "" },
-    { label: "Spotify", href: "" },
+    { label: "YouTube", href: "https://www.youtube.com/@officialseyiisrael" },
+    { label: "Spotify", href: "https://open.spotify.com/artist/3IDJfcUO5QlnOGysjHSDOH" },
     { label: "Apple Music", href: "" },
     { label: "Instagram", href: "" },
     { label: "Facebook", href: "" },
@@ -26,9 +28,19 @@ export const site = {
 
 export const nav = [
   { label: "About", href: "/#about" },
-  { label: "What We Do", href: "/#services" },
-  { label: "Mission", href: "/#mission" },
-  { label: "Values", href: "/#values" },
+  { label: "Services", href: "/services" },
+  { label: "Partnerships", href: "/partnerships" },
+  { label: "Seyi Israel", href: "/seyi-israel" },
+];
+
+// Footer "Navigation" column: the pages plus the home-page sections.
+export const footerNav = [
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "Partnerships", href: "/partnerships" },
+  { label: "About Seyi Israel", href: "/seyi-israel" },
+  { label: "Mission & Values", href: "/#mission" },
+  { label: "Contact", href: "/#contact" },
 ];
 
 export const hero = {
@@ -56,7 +68,15 @@ export const about = {
     "Media engagement",
     "Event management",
   ],
-  founder: { name: "Seyi Israel", role: "Founder · Worship leader, singer & music entrepreneur" },
+  // From "About Seyi Israel Music" (client PDF, Dec 2026)
+  history:
+    "Established in Nigeria in 2020 as an independent record label, Seyi Israel Music has generated over 10 million streams and views across global digital platforms. In 2026 we expanded into the United Kingdom, bridging the musical heritage of West Africa with the UK entertainment landscape.",
+  stats: [
+    { value: "2020", label: "Founded in Nigeria" },
+    { value: "10M+", label: "Streams & views" },
+    { value: "2026", label: "UK operations launched" },
+  ],
+  founder: { name: "Seyi Israel", role: "Founder & CEO · Recording artist, songwriter & producer", href: "/seyi-israel" },
 };
 
 export const services = {
@@ -177,6 +197,7 @@ export const contact = {
       { value: "talent", label: "Talent discovery & development" },
       { value: "workshops", label: "Workshops & skills training" },
       { value: "media", label: "Media & creative engagement" },
+      { value: "partnership", label: "Partnerships & collaborative productions" },
       { value: "other", label: "Something else" },
     ],
   },
