@@ -11,7 +11,9 @@ export const metadata: Metadata = { title: p.meta.title, description: p.meta.des
 export default function FounderPage() {
   return (
     <>
-      <PageHero kicker={p.hero.kicker} title={p.hero.title} roles={p.hero.roles} image={p.hero.image} imageAlt={p.hero.imageAlt} position="center 12%" />
+      <PageHero kicker={p.hero.kicker} title={p.hero.title} roles={p.hero.roles} image={p.hero.image} imageAlt={p.hero.imageAlt} position="center 12%">
+        <Listen dark />
+      </PageHero>
 
       <section className="section">
         <div className="container intro-grid">
@@ -30,9 +32,11 @@ export default function FounderPage() {
             <h2 className="h-lead reveal">{p.career.title}</h2>
           </div>
           <div className="about-grid">
-            <figure className="about-photo reveal">
-              <Photo file={p.career.image} alt={p.career.imageAlt} />
-            </figure>
+            <div className="photo-pair reveal">
+              {p.career.images.map((im) => (
+                <figure key={im.file} className="photo-pair-item"><Photo file={im.file} alt={im.alt} /></figure>
+              ))}
+            </div>
             <div className="about-copy about-copy-dark reveal">
               {p.career.text.map((t) => <p key={t}>{t}</p>)}
               <Listen dark />

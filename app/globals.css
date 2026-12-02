@@ -380,6 +380,10 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
 .offer-foot .p-lg { max-width: 56ch; }
 .offer-foot .btn { flex-shrink: 0; }
 
+.page-hero-extra { margin-top: 28px; }
+.photo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.photo-pair-item { aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; }
+
 /* Home: partnerships teaser */
 .teaser-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px, 2.4vw, 32px); margin-top: clamp(48px, 7vw, 96px); }
 .teaser { display: grid; gap: 10px; align-content: start; }
@@ -429,3 +433,7 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
   .footer-cols { grid-template-columns: 1fr; }
   .mission-card { min-height: 0; }
 }
+
+/* Founder page: two career photos side by side */
+.about-grid:has(.photo-pair) { grid-template-columns: 1fr 1fr; align-items: center; }
+@media (max-width: 991px) { .about-grid:has(.photo-pair) { grid-template-columns: 1fr; } }

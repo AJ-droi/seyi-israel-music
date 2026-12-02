@@ -7,44 +7,26 @@ type Item = { title: string; text: string };
 /* ------------------------------------------------------------------ /services */
 export const servicesPage = {
   meta: {
-    title: "Services | Seyi Israel Music Ltd",
+    title: "Core Services | Seyi Israel Music Ltd",
     description:
       "Record label operations, executive music production, music production, project management, programme direction and event management across the UK, Nigeria and beyond.",
   },
   hero: {
-    kicker: "Our Services",
+    kicker: "Core Services",
     title: "Where purposeful artistry meets global excellence.",
     lead:
-      "Established in Nigeria in 2020, Seyi Israel Music began with a singular vision: to discover, develop, and amplify extraordinary musical talent. Today we operate as an international creative hub, bridging the vibrant musical heritage of West Africa with the dynamic entertainment landscape of the UK and beyond.",
-    image: "derby-carol-rehearsal.jpg",
-    imageAlt: "Seyi Israel conducting a community choir rehearsal",
-  },
-  uk: {
-    label: "UK Vision",
-    title: "Bridging markets, elevating talent.",
-    text:
-      "Our expansion into the United Kingdom is a strategic commitment to redefining how cross-border music, talent, and live experiences are built. In the UK, Seyi Israel Music operates as a comprehensive, end-to-end partner for artists, ministries, corporate brands, and industry collaborators.",
-    pillars: [
-      {
-        title: "A cross-border creative ecosystem",
-        text: "We connect UK-based artists, songwriters, and producers with authentic Afro-fusion, gospel, and contemporary soundscapes, while giving African talent a structured launchpad into UK media, distribution, and live touring circuits.",
-      },
-      {
-        title: "Agile, full-service execution",
-        text: "From single-track production for an independent artist to full-scale concert curation for a major organisation, our model offers modular yet unified support, taking ideas from initial studio sketches to sold-out live venues.",
-      },
-      {
-        title: "Industry-standard excellence",
-        text: "Operating in line with UK music industry frameworks, licensing standards, and broadcast requirements, we pair creative innovation with disciplined project management and measurable commercial outcomes.",
-      },
-    ] as Item[],
+      "Seyi Israel Music exists to discover, develop, and amplify extraordinary musical talent. We operate as an international creative hub, bridging the vibrant musical heritage of West Africa with the dynamic entertainment landscape of the UK and beyond.",
+    image: "services-hero.jpg",
+    imageAlt: "Seyi Israel and his band performing on a lit concert stage",
   },
   core: {
     label: "Core Services",
-    title: "Six disciplines, one end-to-end partner.",
+    title: "Six disciplines, one end-to-end partner for artists, ministries, brands and industry collaborators.",
     items: [
       {
         title: "Record Label Operations",
+        image: "core-record-label.jpg",
+        imageAlt: "Gospel artist performing, supported by artist development and management",
         intro: "Backed by a catalogue that has surpassed 10 million streams and views, we provide a sustainable, growth-focused home for emerging and established artists.",
         points: [
           { title: "Artist development", text: "Brand positioning, vocal coaching, stagecraft, and long-term career strategy." },
@@ -54,6 +36,8 @@ export const servicesPage = {
       },
       {
         title: "Executive Music Production",
+        image: "core-executive-production.jpg",
+        imageAlt: "Seyi Israel directing a live gospel recording with keyboards and choir",
         intro: "We serve as the creative and commercial anchor for major recording projects, ensuring every release meets global artistic and market standards.",
         points: [
           { title: "Creative direction", text: "Shaping the sonic identity, thematic cohesion, and visual storytelling of singles, EPs, albums, and live recordings." },
@@ -63,6 +47,8 @@ export const servicesPage = {
       },
       {
         title: "Music Production",
+        image: "core-music-production.jpg",
+        imageAlt: "Vocalist recording in a studio booth",
         intro: "Our hands-on audio production team brings technical precision and musical depth to every stage of the recording process.",
         points: [
           { title: "Songwriting & composition", text: "Collaborative writing sessions, lyric refinement, and original melodies tailored to the artist's voice." },
@@ -72,6 +58,8 @@ export const servicesPage = {
       },
       {
         title: "Music Project Management",
+        image: "core-project-management.jpg",
+        imageAlt: "Rehearsal with band and orchestra coordinated by Seyi Israel",
         intro: "Great music requires disciplined execution. We remove logistical bottlenecks by applying structured project management to the creative lifecycle.",
         points: [
           { title: "Release roadmaps & timelines", text: "Rollout schedules spanning pre-production, asset creation, marketing, and post-release momentum." },
@@ -81,6 +69,8 @@ export const servicesPage = {
       },
       {
         title: "Programme Director Services",
+        image: "core-programme-director.jpg",
+        imageAlt: "Seyi Israel leading his band on stage",
         intro: "We bring creative architecture and show-running expertise to live concerts, broadcasts, and special musical initiatives.",
         points: [
           { title: "Creative curation & show flow", text: "Setlists, musical transitions, thematic arcs, and pacing that hold an audience from start to finish." },
@@ -90,7 +80,9 @@ export const servicesPage = {
       },
       {
         title: "Event Management",
-        intro: "From intimate industry showcases to large-scale concerts and worship experiences, we manage the entire lifecycle of live event delivery across the UK.",
+        image: "core-event-management.jpg",
+        imageAlt: "One Sound Gospel concert stage with lighting and a full audience",
+        intro: "From intimate industry showcases to large-scale concerts and gospel music experiences, we manage the entire lifecycle of live event delivery across the UK.",
         points: [
           { title: "Planning & venue logistics", text: "Venue sourcing, UK health and safety compliance, technical riders, stage design, and vendor management." },
           { title: "Live production & show calling", text: "Stage management, sound and lighting coordination, and dedicated artist hospitality." },
@@ -124,7 +116,7 @@ export const founderPage = {
   },
   intro: [
     "Seyi Israel, born Ayo-Oluwa Oluwatade, is a Nigerian-born, UK-based recording artist, songwriter, music producer, executive music producer and music entrepreneur, with experience spanning music creation, production, artist development, project management and creative industry leadership.",
-    "With a professional journey that began in Nigeria and expanded into the United Kingdom, he has built a multifaceted career within the contemporary gospel music industry, combining artistic creativity with business strategy, production management and an understanding of the evolving global music landscape.",
+    "With a professional journey spanning the United Kingdom and Nigeria, he has built a multifaceted career within the contemporary gospel music industry, combining artistic creativity with business strategy, production management and an understanding of the evolving global music landscape.",
   ],
   career: {
     label: "Music Career",
@@ -135,20 +127,22 @@ export const founderPage = {
     ],
     discographyLabel: "Notable releases",
     discography: [
-      { title: "Miracle Worker" },
-      { title: "No More Veil" },
-      { title: "Name Above Everything", note: "feat. Eben" },
-      { title: "The Steadfast Love" },
       { title: "For You Are Glorious" },
+      { title: "No More Veil" },
+      { title: "The Steadfast Love" },
+      { title: "Your Way" },
+      { title: "Miracle Worker" },
+    ] as { title: string; note?: string }[],
+    images: [
+      { file: "seyi-establish-1.jpg", alt: "Seyi Israel singing on stage with his band" },
+      { file: "seyi-establish-2.jpg", alt: "Seyi Israel performing with his hand raised" },
     ],
-    image: "seyi-israel-worship.jpg",
-    imageAlt: "Seyi Israel leading worship with his hand raised",
   },
   entrepreneur: {
     label: "Entrepreneurship",
     title: "Founder and Chief Executive Officer of Seyi Israel Music.",
     text:
-      "Established in Nigeria in 2020 as a record label before expanding into the United Kingdom in 2026, the company was founded to develop musical talent, produce quality recordings, manage creative projects and contribute to the growth of the contemporary gospel music industry. Under his leadership, its work spans:",
+      "The company was founded to develop musical talent, produce quality recordings, manage creative projects and contribute to the growth of the contemporary gospel music industry. Under his leadership, its work spans:",
     disciplines: [
       { title: "Record Label Management", text: "Music releases, artist development, distribution and promotion." },
       { title: "Executive Music Production", text: "Creative oversight, strategic direction, production coordination and delivery." },
@@ -195,8 +189,8 @@ export const partnershipsPage = {
     title: "From concept to stage, we bring creative projects to life.",
     lead:
       "We work with theatres, cultural institutions, chaplaincies, local authorities, schools and community organisations, combining creative vision with practical project management.",
-    image: "derby-carol-performance.jpg",
-    imageAlt: "The community choir performing at Derby Market Hall beside a Christmas tree",
+    image: "partnerships-hero.jpg",
+    imageAlt: "Seyi Israel at the keyboard accompanying the community choir at Derby Market Hall",
   },
   derby: {
     label: "Derby Theatre",
@@ -217,7 +211,7 @@ export const partnershipsPage = {
     gallery: [
       { file: "derby-carol-rehearsal.jpg", alt: "Seyi Israel conducting the community choir in rehearsal" },
       { file: "derby-carol-choir.jpg", alt: "Choir members rehearsing with Seyi Israel at the keyboard" },
-      { file: "derby-theatre.jpg", alt: "Derby Theatre entrance" },
+      { file: "derby-theatre.jpg", alt: "Derby Theatre sign" },
     ],
     objectivesLabel: "Objectives",
     objectives: [

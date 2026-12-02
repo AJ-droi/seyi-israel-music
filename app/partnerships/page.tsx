@@ -21,7 +21,7 @@ export default function PartnershipsPage() {
   const { derby, dovegate, offer } = p;
   return (
     <>
-      <PageHero {...p.hero} position="center 28%" />
+      <PageHero {...p.hero} position="right center" />
 
       {/* Derby Theatre */}
       <section className="section case" id="derby-theatre">

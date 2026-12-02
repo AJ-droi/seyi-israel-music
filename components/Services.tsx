@@ -39,7 +39,7 @@ export default function Services() {
           ))}
         </ol>
         <div className="section-more">
-          <a href="/services" className="btn btn-light">Explore all services <Arrow /></a>
+          <a href="/services" className="btn btn-light">Explore core services <Arrow /></a>
         </div>
       </div>
     </section>

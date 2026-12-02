@@ -5,7 +5,7 @@ export default function Hero() {
   const items = Array.from({ length: 8 }, (_, i) => i);
   return (
     <section className="hero" id="top" aria-label="Introduction">
-      <Photo file="hero.jpg" alt="Seyi Israel leading worship on stage" className="hero-bg" priority />
+      <Photo file="hero.jpg" alt="Seyi Israel rehearsing with a live band and orchestra" className="hero-bg" priority />
       <div className="hero-shade" aria-hidden="true" />
       <div className="container hero-inner">
         <div className="hero-top">

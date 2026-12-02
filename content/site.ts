@@ -5,7 +5,7 @@ export const site = {
   name: "Seyi Israel Music Ltd",
   shortName: "Seyi Israel Music",
   meta: {
-    title: "Seyi Israel Music Ltd | Inspirational music, worship & artist development",
+    title: "Seyi Israel Music Ltd | Inspirational gospel music & artist development",
     description:
       "Seyi Israel Music Ltd is a UK-based music company dedicated to producing, promoting, and distributing inspirational music.",
   },
@@ -28,7 +28,7 @@ export const site = {
 
 export const nav = [
   { label: "About", href: "/#about" },
-  { label: "Services", href: "/services" },
+  { label: "Core Services", href: "/services" },
   { label: "Partnerships", href: "/partnerships" },
   { label: "Seyi Israel", href: "/seyi-israel" },
 ];
@@ -36,7 +36,7 @@ export const nav = [
 // Footer "Navigation" column: the pages plus the home-page sections.
 export const footerNav = [
   { label: "Home", href: "/" },
-  { label: "Services", href: "/services" },
+  { label: "Core Services", href: "/services" },
   { label: "Partnerships", href: "/partnerships" },
   { label: "About Seyi Israel", href: "/seyi-israel" },
   { label: "Mission & Values", href: "/#mission" },
@@ -44,10 +44,10 @@ export const footerNav = [
 ];
 
 export const hero = {
-  word: "Worship.",
+  word: "Gospel.",
   kicker: ["Producing", "Promoting", "Distributing"],
   kickerNote: "inspirational music",
-  lead: "We combine creativity, worship, and artistry to create content that uplifts, inspires, and engages",
+  lead: "We combine creativity, gospel music, and artistry to create content that uplifts, inspires, and engages",
   leadAccent: "diverse audiences.",
   marquee: "Work With Us",
 };
@@ -57,7 +57,7 @@ export const about = {
   lead:
     "Seyi Israel Music Ltd is a UK-based music company dedicated to producing, promoting, and distributing inspirational music.",
   body:
-    "Founded by Seyi Israel, a professional worship leader, singer, and music entrepreneur, the company combines creativity, worship, and artistry to create content that uplifts, inspires, and engages diverse audiences.",
+    "Founded by Seyi Israel, a professional gospel artist and worship leader, singer, and music entrepreneur, the company combines creativity, gospel music, and artistry to create content that uplifts, inspires, and engages diverse audiences.",
   platform:
     "The company also serves as a platform for artist development, music production, project management, live performance, media engagement, and event management, aiming to bring high-quality, faith-inspired music to global audiences.",
   tags: [
@@ -68,13 +68,13 @@ export const about = {
     "Media engagement",
     "Event management",
   ],
-  // From "About Seyi Israel Music" (client PDF, Dec 2026)
+  // From "About Seyi Israel Music" (client PDF). Client asked (2 Dec) not to mention the founding year/country or a UK expansion date.
   history:
-    "Established in Nigeria in 2020 as an independent record label, Seyi Israel Music has generated over 10 million streams and views across global digital platforms. In 2026 we expanded into the United Kingdom, bridging the musical heritage of West Africa with the UK entertainment landscape.",
+    "Seyi Israel Music's catalogue has generated over 10 million streams and views across global digital platforms, bridging the musical heritage of West Africa with the UK entertainment landscape and beyond.",
   stats: [
-    { value: "2020", label: "Founded in Nigeria" },
     { value: "10M+", label: "Streams & views" },
-    { value: "2026", label: "UK operations launched" },
+    { value: "6", label: "Core services" },
+    { value: "100", label: "Voice community choir directed" },
   ],
   founder: { name: "Seyi Israel", role: "Founder & CEO · Recording artist, songwriter & producer", href: "/seyi-israel" },
 };
@@ -98,19 +98,19 @@ export const services = {
       points: [
         "Managing music projects, concerts, and live performances",
         "Coordinating production, logistics, and creative direction",
-        "Organizing worship nights, concerts, and talent showcases",
+        "Organizing gospel music nights, concerts, and talent showcases",
       ],
-      tags: ["Concerts", "Worship nights", "Showcases"],
+      tags: ["Concerts", "Gospel music nights", "Showcases"],
       image: "service-live.jpg",
     },
     {
       title: "Talent Discovery & Development",
       points: [
-        "Identifying and mentoring emerging artists and worship leaders",
+        "Identifying and mentoring emerging artists and gospel music leaders",
         "Delivering structured workshops for personal transformation and confidence-building",
         "Fostering creative expression, emotional wellbeing, and vocational skill development",
       ],
-      tags: ["Mentorship", "Worship leaders", "Wellbeing"],
+      tags: ["Mentorship", "Gospel artists", "Wellbeing"],
       image: "service-talent.jpg",
     },
     {
@@ -141,7 +141,7 @@ export const services = {
 export const vision = {
   label: "Our Vision",
   text:
-    "To become a leading UK-based music company that inspires worship, nurtures talent, and creates global impact through music, while empowering artists and communities to reach their full creative potential.",
+    "To become a leading UK-based music company that inspires through gospel music, nurtures talent, and creates global impact through music, while empowering artists and communities to reach their full creative potential.",
 };
 
 export const mission = {
@@ -151,7 +151,7 @@ export const mission = {
     "Producing and distributing professional music across multiple genres",
     "Managing music projects, live performances, concerts, and all music media",
     "Providing mentorship, talent discovery, and development for emerging artists",
-    "Organizing live events, worship sessions, and workshops",
+    "Organizing live events, gospel music sessions, and workshops",
     "Equipping participants with vocational and employable skills in the music industry",
   ],
 };

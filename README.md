@@ -14,7 +14,7 @@ npm run dev      # open http://localhost:3000
 - `/` landing page, built from the company profile in `copy.md`: Hero, Who We Are (with 2020 / 10M+ / 2026 stats and
   Spotify/YouTube buttons), What We Do (5 areas), Vision, Our Mission, Our Values, Partnerships teaser, Governance,
   Work With Us (contact form), Footer.
-- `/services`: the six core services and UK vision (from "About Seyi Israel Music" PDF).
+- `/services` ("Core Services"): the six core services, each with a photo (from "About Seyi Israel Music" PDF).
 - `/seyi-israel`: founder biography, releases, education (from "About Seyi Israel" PDF).
 - `/partnerships`: Derby Theatre Christmas 2025 choir and HMP Dovegate case studies, plus partnership services
   (from the two partnership PDFs).
@@ -85,3 +85,11 @@ no attribution required): unsplash.com/photos/YQ6yIvN5eHY (microphone), _ItXCcGb
 
 ## Dependencies
 Next.js is pinned to 16.4.6 (16.4.2, used on earlier client sites, has known advisories that `npm audit` flags).
+
+## Client changes, 2 Dec 2026
+- "Worship" wording changed to "gospel music" (founder line: "professional gospel artist and worship leader").
+- No mention of the company starting in Nigeria in 2020 or expanding to the UK in 2026 (client request).
+- Photos from the client's "Seyi-Must" folder: home hero, vision band, all five What We Do cards, Core Services hero
+  (concert-2) and core-*.jpg, founder career pair (seyi-establish-1/2), Derby Theatre sign.
+- `partnerships-hero.jpg` is the Derby Market Hall photo on a blurred backdrop so the keyboard stays in view.
+- Releases order: For You Are Glorious, No More Veil, The Steadfast Love, Your Way, Miracle Worker.
