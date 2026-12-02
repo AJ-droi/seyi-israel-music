@@ -35,7 +35,22 @@ export default function Hero() {
           </p>
           <h1 className="hero-word">
             <span className="sr-only">Seyi Israel Music — </span>
-            {hero.word}
+            {/* "Gospel.music.genre": first word large, the rest smaller; "music" in a light weight */}
+            {(() => {
+              const [main, ...rest] = hero.word.split(".");
+              return (
+                <>
+                  <span className="hw-main">{main}</span>
+                  {rest.length > 0 && (
+                    <span className="hw-rest">
+                      {rest.map((r, i) => (
+                        <span key={r}>.<span className={i === 0 ? "hw-light" : undefined}>{r}</span></span>
+                      ))}
+                    </span>
+                  )}
+                </>
+              );
+            })()}
           </h1>
         </div>
       </div>

@@ -28,7 +28,7 @@ export default function Footer() {
             {site.email && <a className="footer-email" href={`mailto:${site.email}`}>{site.email}</a>}
           </div>
         </div>
-        <p className="footer-word" aria-hidden="true">Seyi Israel</p>
+        <p className="footer-word" aria-hidden="true">Seyi Israel<sup>™</sup></p>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} {site.name}. Registered in England and Wales, company no. {site.companyNumber}.</span>
           <span className="footer-legal">

@@ -437,3 +437,16 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
 /* Founder page: two career photos side by side */
 .about-grid:has(.photo-pair) { grid-template-columns: 1fr 1fr; align-items: center; }
 @media (max-width: 991px) { .about-grid:has(.photo-pair) { grid-template-columns: 1fr; } }
+
+/* 2 Dec: longer hero word ("Gospel.music.genre") and ™ on the footer word */
+.hero-word { font-size: clamp(40px, 9.6vw, 150px); letter-spacing: -.05em; line-height: .9; }
+.footer-word { font-size: clamp(56px, 19.5vw, 262px); }
+.footer-word sup { font-size: .22em; vertical-align: top; position: relative; top: .35em; margin-left: .05em; letter-spacing: 0; font-weight: 600; }
+
+/* Hero word split: big "Gospel", smaller ".music.genre", "music" not bold */
+.hero-word { display: flex; flex-wrap: wrap; align-items: baseline; font-size: clamp(84px, 16vw, 230px); line-height: .82; white-space: normal; }
+.hw-main { white-space: nowrap; }
+.hw-rest { font-size: .36em; letter-spacing: -.035em; white-space: nowrap; }
+.hw-light { font-weight: 300; }
+.hero-word { flex-wrap: nowrap; font-size: clamp(56px, 16vw, 230px); }
+@media (max-width: 1240px) { .nav-links .clock { display: none; } }

@@ -44,7 +44,7 @@ export const footerNav = [
 ];
 
 export const hero = {
-  word: "Gospel.",
+  word: "Gospel.music.genre",
   kicker: ["Producing", "Promoting", "Distributing"],
   kickerNote: "inspirational music",
   lead: "We combine creativity, gospel music, and artistry to create content that uplifts, inspires, and engages",

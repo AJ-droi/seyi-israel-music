@@ -59,7 +59,7 @@ export const servicesPage = {
       {
         title: "Music Project Management",
         image: "core-project-management.jpg",
-        imageAlt: "Rehearsal with band and orchestra coordinated by Seyi Israel",
+        imageAlt: "Packed gospel concert audience with raised hands in front of a lit stage",
         intro: "Great music requires disciplined execution. We remove logistical bottlenecks by applying structured project management to the creative lifecycle.",
         points: [
           { title: "Release roadmaps & timelines", text: "Rollout schedules spanning pre-production, asset creation, marketing, and post-release momentum." },
