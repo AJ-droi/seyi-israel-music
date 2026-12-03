@@ -69,7 +69,7 @@ export const privacy = {
         [
           "Resend, which delivers the messages sent through our contact form by email",
           "[Website host, e.g. Vercel], which hosts this website",
-          "[Email provider, e.g. Google Workspace or Microsoft 365], which hosts our email inbox",
+          "Google (Gmail), which hosts our email inbox",
         ],
         "We may also share information if we are required to by law, or to protect our rights or the safety of others.",
       ],

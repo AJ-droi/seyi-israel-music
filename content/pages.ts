@@ -180,18 +180,37 @@ export const founderPage = {
 /* ------------------------------------------------------------------ /partnerships */
 export const partnershipsPage = {
   meta: {
-    title: "Partnerships & Collaborative Productions | Seyi Israel Music Ltd",
+    title: "Artistic & Creative Collaborations | Seyi Israel Music Ltd",
     description:
-      "Community choirs, theatre collaborations and institutional music engagements, including Derby Theatre's Christmas 2025 programme and HMP Dovegate.",
+      "Gospel artists, music labels and cultural organisations Seyi Israel Music works with, including Eben, Moses Bliss, Promise Paul, Jacki Wright, Derby Theatre, HMP Dovegate and Derby City Vision.",
   },
   hero: {
-    kicker: "Partnerships",
-    title: "From concept to stage, we bring creative projects to life.",
+    kicker: "Collaborations",
+    title: "Artistic & Creative Collaborations",
+    // From "About the Company (2).pdf" (client, 3 Dec 2026)
     lead:
-      "We work with theatres, cultural institutions, chaplaincies, local authorities, schools and community organisations, combining creative vision with practical project management.",
+      "Seyi Israel Music Ltd works with talented gospel artists, established music labels and cultural organisations to produce inspiring music and deliver professional live experiences. Our collaborations span music production, songwriting, artist development, project management, executive production and community engagement, reaching audiences across the UK and internationally.",
     image: "partnerships-hero.jpg",
     imageAlt: "Seyi Israel at the keyboard accompanying the community choir at Derby Market Hall",
   },
+  artists: {
+    label: "Artists & Music",
+    title: "Artists & music collaborations",
+    // Eben and Moses Bliss photos supplied by the user (3 Dec 2026). A card with no image shows initials instead.
+    items: [
+      { name: "Seyi Israel", role: "Founder & Recording Artist", image: "seyi-israel.jpg", href: "/seyi-israel",
+        text: "The company's founder and signed gospel artist, whose releases have generated several million streams and views across digital platforms." },
+      { name: "Eben", role: "International Gospel Artist", image: "artist-eben.jpg",
+        text: "Featured on Seyi Israel's Name Above Everything (2019). Eben's record label, Hammer House Records, also partnered in the executive production." },
+      { name: "Moses Bliss", role: "International Gospel Artist", image: "artist-moses-bliss.jpg",
+        text: "Featured on This Is Amazing Grace (2020), an impactful collaboration that broadened the song's reach within the gospel music audience." },
+      { name: "Promise Paul", role: "Signed Recording Artist & Songwriter", image: "artist-promise-paul.jpg",
+        text: "A lead artist and songwriting collaborator whose contributions include No More Veil, a release that has achieved millions of views, alongside other Seyi Israel Music productions." },
+      { name: "Jacki Wright", role: "UK Recording Artist", image: "artist-jacki-wright.jpg",
+        text: "Supported through music production, artist development and project management, helping shape and deliver her recording projects." },
+    ] as { name: string; role: string; text: string; image?: string; initials?: string; href?: string }[],
+  },
+  organisationsLabel: "Organisational & Live Performance Collaborations",
   derby: {
     label: "Derby Theatre",
     partner: "Seyi Israel Music × Derby Theatre",
@@ -199,12 +218,12 @@ export const partnershipsPage = {
     facts: [
       { term: "Production supported", value: "Oliver Twist, Christmas 2025" },
       { term: "Performance", value: "Friday 19 December 2025" },
-      { term: "Venue", value: "Derby Market Hall, Derby" },
+      { term: "Venues", value: "Derby Market Hall and Derby Studio, Derby" },
       { term: "Project duration", value: "Six weeks" },
       { term: "Choir", value: "Approximately 100 performers" },
     ],
     summary: [
-      "In December 2025, Seyi Israel Music led a creative production and project management collaboration with Derby Theatre's Christmas 2025 programme: a festive community pre-show for its production of Oliver Twist.",
+      "In December 2025, Seyi Israel Music collaborated with Derby Theatre, under Caroline Barth, Creative Learning Director, on a Christmas Carol live music experience at Derby Market Hall and Derby Studio: a festive community pre-show for its production of Oliver Twist, combining live performance, musical production and community engagement.",
       "Over six weeks, Seyi Israel recruited, trained and directed an intergenerational mass choir of around 100 men, women and children from diverse ethnicities, nationalities and backgrounds, culminating in a performance of traditional carols and songs from around the world, with a live band, at Derby Market Hall.",
       "The event was publicly listed by Visit Derby as an Intergenerational Concert Choir performance facilitated by Ayo-Oluwa Oluwatade (Seyi Israel).",
     ],
@@ -258,6 +277,27 @@ export const partnershipsPage = {
       { file: "hmp-dovegate-chaplaincy.jpg", alt: "Seyi Israel with the Church of England Chaplain at HMP Dovegate" },
       { file: "hmp-dovegate.jpg", alt: "HMP Dovegate entrance, Staffordshire" },
     ],
+  },
+  cityVision: {
+    label: "Derby City Vision",
+    partner: "Seyi Israel Music × Derby City Vision",
+    title: "Live music across Derby's event venues and churches",
+    facts: [
+      { term: "Period", value: "2024–2025" },
+      { term: "Led by", value: "Simon Shaw, Derby City Vision" },
+      { term: "Where", value: "Multiple event venues and churches in Derby" },
+      { term: "Audience", value: "Approximately 1,000 people (cumulative)" },
+    ],
+    summary: [
+      "Seyi Israel Music collaborated with Derby City Vision, led by Simon Shaw, to provide professional music performers across multiple event venues and churches in Derby.",
+      "These engagements supported community connection through live music, reaching an estimated cumulative audience of approximately 1,000 people.",
+    ],
+    gallery: [
+      { file: "city-vision-performance.jpg", alt: "Seyi Israel performing with musicians at a Derby City Vision event" },
+      { file: "city-vision-logo.jpg", alt: "Derby City Vision logo" },
+    ],
+    closing:
+      "Together, these collaborations reflect Seyi Israel Music Ltd's commitment to artistic excellence, meaningful partnerships and the power of music to inspire audiences across diverse settings.",
   },
   offer: {
     label: "Work With Us",

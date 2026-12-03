@@ -18,14 +18,48 @@ function Facts({ items }: { items: { term: string; value: string }[] }) {
 }
 
 export default function PartnershipsPage() {
-  const { derby, dovegate, offer } = p;
+  const { artists, derby, dovegate, cityVision, offer } = p;
   return (
     <>
       <PageHero {...p.hero} position="right center" />
 
+      {/* Artists & music collaborations */}
+      <section className="section section-soft" id="artists">
+        <div className="container">
+          <div className="intro-grid">
+            <Label text={artists.label} />
+            <h2 className="h-display reveal">{artists.title}</h2>
+          </div>
+          <ul className="artist-grid">
+            {artists.items.map((a, i) => {
+              const body = (
+                <>
+                  <div className="artist-photo">
+                    {a.image ? (
+                      <Photo file={a.image} alt={`Portrait of ${a.name}`} />
+                    ) : (
+                      <div className="artist-initials" role="img" aria-label={a.name}><span>{a.initials}</span></div>
+                    )}
+                  </div>
+                  <p className="artist-role">{a.role}</p>
+                  <h3>{a.name}{a.href && <span aria-hidden="true"> →</span>}</h3>
+                  <p className="artist-text">{a.text}</p>
+                </>
+              );
+              return (
+                <li key={a.name} className="artist reveal" style={{ transitionDelay: `${i * 60}ms` }}>
+                  {a.href ? <a href={a.href} className="artist-link">{body}</a> : body}
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </section>
+
       {/* Derby Theatre */}
       <section className="section case" id="derby-theatre">
         <div className="container">
+          <h2 className="org-heading reveal">{p.organisationsLabel}</h2>
           <div className="intro-grid">
             <Label text={derby.label} />
             <div className="reveal stack">
@@ -100,6 +134,31 @@ export default function PartnershipsPage() {
               <figure key={g.file} className="gallery-item reveal"><Photo file={g.file} alt={g.alt} /></figure>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Derby City Vision */}
+      <section className="section case case-divided" id="derby-city-vision">
+        <div className="container">
+          <div className="intro-grid">
+            <Label text={cityVision.label} />
+            <div className="reveal stack">
+              <p className="case-partner">{cityVision.partner}</p>
+              <h2 className="h-display">{cityVision.title}</h2>
+            </div>
+          </div>
+          <div className="case-grid">
+            <Facts items={cityVision.facts} />
+            <div className="stack reveal">
+              {cityVision.summary.map((t, i) => <p key={t} className={i === 0 ? "p-lg" : "muted"}>{t}</p>)}
+            </div>
+          </div>
+          <div className="gallery gallery-2">
+            {cityVision.gallery.map((g) => (
+              <figure key={g.file} className="gallery-item reveal"><Photo file={g.file} alt={g.alt} /></figure>
+            ))}
+          </div>
+          <p className="p-lg closing-note reveal">{cityVision.closing}</p>
         </div>
       </section>
 

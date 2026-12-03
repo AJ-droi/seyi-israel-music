@@ -7,15 +7,14 @@ export const site = {
   meta: {
     title: "Seyi Israel Music Ltd | Inspirational gospel music & artist development",
     description:
-      "Seyi Israel Music Ltd is a UK-based music company dedicated to producing, promoting, and distributing inspirational music.",
+      "Seyi Israel Music Ltd is a UK independent gospel record label, music production company and creative studio dedicated to discovering, developing and promoting exceptional musical talent.",
   },
   location: { label: "Derby, UK", timeZone: "Europe/London" },
   address: ["18 Selborne Street", "Derby DE24 8WF", "United Kingdom"],
   companyNumber: "17103741", // Companies House
 
-  // TODO: add the client's email and phone. Empty values are hidden on the page.
-  email: "",
-  phone: "",
+  email: "seyiisrael@gmail.com",
+  phone: "+44 7726 735277",
   // TODO: add real links. Entries with an empty href are hidden.
   socials: [
     { label: "YouTube", href: "https://www.youtube.com/@officialseyiisrael" },
@@ -29,7 +28,7 @@ export const site = {
 export const nav = [
   { label: "About", href: "/#about" },
   { label: "Core Services", href: "/services" },
-  { label: "Partnerships", href: "/partnerships" },
+  { label: "Collaborations", href: "/partnerships" },
   { label: "Seyi Israel", href: "/seyi-israel" },
 ];
 
@@ -37,7 +36,7 @@ export const nav = [
 export const footerNav = [
   { label: "Home", href: "/" },
   { label: "Core Services", href: "/services" },
-  { label: "Partnerships", href: "/partnerships" },
+  { label: "Collaborations", href: "/partnerships" },
   { label: "About Seyi Israel", href: "/seyi-israel" },
   { label: "Mission & Values", href: "/#mission" },
   { label: "Contact", href: "/#contact" },
@@ -45,7 +44,7 @@ export const footerNav = [
 
 export const hero = {
   word: "Gospel.music.genre",
-  kicker: ["Producing", "Promoting", "Distributing"],
+  kicker: ["Producing", "Developing", "Performing"],
   kickerNote: "inspirational music",
   lead: "We combine creativity, gospel music, and artistry to create content that uplifts, inspires, and engages",
   leadAccent: "diverse audiences.",
@@ -54,12 +53,15 @@ export const hero = {
 
 export const about = {
   label: "Who We Are",
+  // From "About the Company (1).pdf" (client, 3 Dec 2026).
   lead:
-    "Seyi Israel Music Ltd is a UK-based music company dedicated to producing, promoting, and distributing inspirational music.",
-  body:
-    "Founded by Seyi Israel, a professional gospel artist and worship leader, singer, and music entrepreneur, the company combines creativity, gospel music, and artistry to create content that uplifts, inspires, and engages diverse audiences.",
-  platform:
-    "The company also serves as a platform for artist development, music production, project management, live performance, media engagement, and event management, aiming to bring high-quality, faith-inspired music to global audiences.",
+    "Seyi Israel Music Ltd is a UK independent gospel record label, music production company and creative studio dedicated to discovering, developing and promoting exceptional musical talent.",
+  body: [
+    "Driven by creativity and the transformative power of music, we provide professional music production, recording, artist development, creative direction, project management and entertainment services.",
+    "Our growing portfolio of gospel artists and productions reaches audiences across the UK, Nigeria and internationally. Over recent years, our catalogue has generated approximately 10 million cumulative streams and views across major digital platforms.",
+    "We empower artists to develop their sound, share their message and build sustainable musical careers through excellence, collaboration and purposeful creativity.",
+  ],
+  image: { file: "about-studio.jpg", alt: "Recording session in the Seyi Israel Music studio", caption: "Our studio" },
   tags: [
     "Artist development",
     "Music production",
@@ -68,9 +70,7 @@ export const about = {
     "Media engagement",
     "Event management",
   ],
-  // From "About Seyi Israel Music" (client PDF). Client asked (2 Dec) not to mention the founding year/country or a UK expansion date.
-  history:
-    "Seyi Israel Music's catalogue has generated over 10 million streams and views across global digital platforms, bridging the musical heritage of West Africa with the UK entertainment landscape and beyond.",
+  // Client asked (2 Dec) not to mention the founding year/country or a UK expansion date.
   stats: [
     { value: "10M+", label: "Streams & views" },
     { value: "6", label: "Core services" },
@@ -186,7 +186,7 @@ export const contact = {
     title: "Send us a message",
     button: "Send Message",
     // Where messages go. Falls back to CONTACT_TO in the environment (see README).
-    to: "", // TODO: client's inbox, e.g. hello@seyiisraelmusic.com
+    to: "seyiisrael@gmail.com",
     confirmation: "Thank you. Your message has been sent and we'll be in touch soon.",
     error: "Sorry, your message couldn't be sent right now. Please try again shortly.",
     // Shown under the submit button, followed by a link to /privacy

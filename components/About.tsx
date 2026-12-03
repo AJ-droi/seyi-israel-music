@@ -16,18 +16,17 @@ export default function About() {
             <div key={s.label}><dt>{s.label}</dt><dd>{s.value}</dd></div>
           ))}
         </dl>
-        <div className="about-grid">
-          <figure className="about-photo reveal">
-            <Photo file="seyi-israel.jpg" alt="Portrait of Seyi Israel" />
+        <div className="about-grid about-grid-wide">
+          <figure className="about-photo about-photo-wide reveal">
+            <Photo file={about.image.file} alt={about.image.alt} />
             <figcaption>
-              <strong><a href={about.founder.href}>{about.founder.name} <span aria-hidden="true">→</span></a></strong>
-              <span>{about.founder.role}</span>
+              <strong>{about.image.caption}</strong>
             </figcaption>
           </figure>
           <div className="about-copy reveal">
-            <p className="p-lg">{about.body}</p>
-            <p>{about.history}</p>
-            <p>{about.platform}</p>
+            {about.body.map((t, i) => (
+              <p key={t} className={i === 0 ? "p-lg" : undefined}>{t}</p>
+            ))}
             <ul className="tags" aria-label="Areas of work">
               {about.tags.map((t) => (
                 <li key={t} className="tag">{t}</li>
