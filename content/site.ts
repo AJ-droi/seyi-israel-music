@@ -46,7 +46,7 @@ export const hero = {
   word: "Gospel.music.genre",
   kicker: ["Record Label", "Producers", "Music Studio"],
   kickerNote: "inspirational music",
-  lead: "We combine creativity, gospel music, and artistry to create content that uplifts, inspires, and engages",
+  lead: "We combine creativity, gospel music, and artistry to create sounds that uplifts, inspires, and engages",
   leadAccent: "diverse audiences.",
   marquee: "Work With Us",
 };
