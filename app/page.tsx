@@ -4,7 +4,6 @@ import Services from "@/components/Services";
 import Vision from "@/components/Vision";
 import Mission from "@/components/Mission";
 import Values from "@/components/Values";
-import Governance from "@/components/Governance";
 import PartnersTeaser from "@/components/PartnersTeaser";
 import Contact from "@/components/Contact";
 
@@ -18,7 +17,6 @@ export default function Home() {
       <Mission />
       <Values />
       <PartnersTeaser />
-      <Governance />
       <Contact />
     </>
   );

@@ -5,7 +5,7 @@ export const site = {
   name: "Seyi Israel Music Ltd",
   shortName: "Seyi Israel Music",
   meta: {
-    title: "Seyi Israel Music Ltd | Inspirational gospel music & artist development",
+    title: "Seyi Israel Music Ltd | Record Label, Music Producers and Live Performance",
     description:
       "Seyi Israel Music Ltd is a UK independent gospel record label, music production company and creative studio dedicated to discovering, developing and promoting exceptional musical talent.",
   },
@@ -44,7 +44,7 @@ export const footerNav = [
 
 export const hero = {
   word: "Gospel.music.genre",
-  kicker: ["Record Label", "Producers", "Music Studio"],
+  kicker: ["Record Label", "Producers", "Music Studio", "Live Performance"],
   kickerNote: "inspirational music",
   lead: "We combine creativity, gospel music, and artistry to create sounds that uplifts, inspires, and engages",
   leadAccent: "diverse audiences.",

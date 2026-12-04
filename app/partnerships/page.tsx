@@ -41,7 +41,7 @@ export default function PartnershipsPage() {
                       <div className="artist-initials" role="img" aria-label={a.name}><span>{a.initials}</span></div>
                     )}
                   </div>
-                  <p className="artist-role">{a.role}</p>
+                  <p className="artist-role">{a.role}{a.years && <span className="artist-years"> · {a.years}</span>}</p>
                   <h3>{a.name}{a.href && <span aria-hidden="true"> →</span>}</h3>
                   <p className="artist-text">{a.text}</p>
                 </>

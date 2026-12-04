@@ -476,3 +476,12 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
 @media (max-width: 1100px) { .artist-grid { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 991px) { .teaser-grid-3 { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .artist-grid { grid-template-columns: 1fr 1fr; } }
+
+/* 4 Dec: ™ level with the top of the "l", with a small gap */
+.footer-word sup { font-size: .2em; vertical-align: baseline; position: relative; top: -2.925em; margin-left: .3em; line-height: 0; }
+/* 4 Dec: even gaps between footer columns */
+.footer-cols { grid-template-columns: repeat(4, auto); justify-content: space-between; column-gap: 48px; }
+.footer-address { max-width: 340px; }
+@media (max-width: 991px) { .footer-cols { grid-template-columns: 1fr 1fr; justify-content: stretch; } }
+@media (max-width: 640px) { .footer-cols { grid-template-columns: 1fr; } }
+.artist-years { white-space: nowrap; }
