@@ -23,6 +23,8 @@ export const site = {
     { label: "Instagram", href: "" },
     { label: "Facebook", href: "" },
   ],
+  // Line shown above the Spotify / YouTube buttons.
+  listenIntro: "Click below to stream or view some of our music productions on Spotify and YouTube.",
 };
 
 export const nav = [

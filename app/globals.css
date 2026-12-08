@@ -313,6 +313,8 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
 .page-block { margin-top: clamp(56px, 7vw, 96px); }
 .section-more { margin-top: clamp(32px, 4vw, 48px); display: flex; justify-content: flex-end; }
 .listen { display: flex; flex-wrap: wrap; gap: 12px; }
+.listen-intro { margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--grey); }
+.listen-intro-dark { color: rgba(255,255,255,.75); }
 .page-cta { margin-top: 32px; }
 
 /* Stats row */
