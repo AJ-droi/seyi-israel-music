@@ -349,6 +349,13 @@ img.logo-mark { width: 36px; height: 36px; border-radius: 8px; object-fit: cover
 /* Services page: no photo column, richer points */
 .service-wide { grid-template-columns: minmax(200px, 3fr) 7fr; }
 .service-points-rich { gap: 14px; }
+/* Compact rows for short, paragraph-only services (/services): title sits under the number. */
+@media (min-width: 992px) { .service-compact { grid-template-columns: minmax(200px, 3fr) 6fr minmax(160px, 1.5fr); } }
+.service-compact { align-items: start; padding: clamp(28px, 3vw, 40px) 0; }
+.service-compact .service-head { justify-content: flex-start; gap: 12px; }
+.service-compact .service-intro { font-size: clamp(17px, 1.3vw, 19px); line-height: 1.6; }
+/* Square, like the source photos, so nothing is cropped; the narrower photo column keeps rows short. */
+.service-compact .service-photo { aspect-ratio: 1; }
 .service-points-rich strong { color: var(--white); font-weight: 600; margin-right: 4px; }
 .service-points-rich strong::after { content: ":"; }
 

@@ -9,7 +9,7 @@ export const servicesPage = {
   meta: {
     title: "Core Services | Seyi Israel Music Ltd",
     description:
-      "Record label operations, executive music production, music production, project management, programme direction and event management across the UK, Nigeria and beyond.",
+      "Music production, recording studio services, artist development, music project management, live performance and musical direction, media and promotion, and event management across the UK, Nigeria and beyond.",
   },
   hero: {
     kicker: "Core Services",
@@ -20,76 +20,53 @@ export const servicesPage = {
     imageAlt: "Seyi Israel and his band performing on a lit concert stage",
   },
   core: {
-    label: "Core Services",
-    title: "Six disciplines, one end-to-end partner for artists, ministries, brands and industry collaborators.",
+    // "Our Services" copy from the client (8 Dec 2026). Replaces the earlier six-item list.
+    label: "Our Services",
+    title: "Seven disciplines, one end-to-end partner for artists, ministries, brands and industry collaborators.",
     items: [
       {
-        title: "Record Label Operations",
-        image: "core-record-label.jpg",
-        imageAlt: "Gospel artist performing, supported by artist development and management",
-        intro: "Backed by a catalogue that has surpassed 10 million streams and views, we provide a sustainable, growth-focused home for emerging and established artists.",
-        points: [
-          { title: "Artist development", text: "Brand positioning, vocal coaching, stagecraft, and long-term career strategy." },
-          { title: "Global distribution & rights management", text: "Delivery to all major digital service providers, editorial playlist pitching, royalty administration, and sync licensing." },
-          { title: "Strategic marketing & PR", text: "Data-driven digital campaigns, UK radio and media plugging, press outreach, and audience growth." },
-        ],
-      },
-      {
-        title: "Executive Music Production",
+        title: "Music Production",
         image: "core-executive-production.jpg",
         imageAlt: "Seyi Israel directing a live gospel recording with keyboards and choir",
-        intro: "We serve as the creative and commercial anchor for major recording projects, ensuring every release meets global artistic and market standards.",
-        points: [
-          { title: "Creative direction", text: "Shaping the sonic identity, thematic cohesion, and visual storytelling of singles, EPs, albums, and live recordings." },
-          { title: "A&R and talent curation", text: "Pairing artists with songwriters, session musicians, producers, and featured vocalists." },
-          { title: "Budgeting & quality assurance", text: "Overseeing studio allocations, supervising mixing and mastering standards, and guaranteeing commercial readiness." },
-        ],
+        intro: "Complete music production services, from concept development and composition to arrangement, instrumentation, vocal production, mixing and mastering. We create distinctive sounds that reflect each artist's identity and musical vision.",
       },
       {
-        title: "Music Production",
+        title: "Recording Studio Services",
         image: "core-music-production.jpg",
         imageAlt: "Vocalist recording in a studio booth",
-        intro: "Our hands-on audio production team brings technical precision and musical depth to every stage of the recording process.",
-        points: [
-          { title: "Songwriting & composition", text: "Collaborative writing sessions, lyric refinement, and original melodies tailored to the artist's voice." },
-          { title: "Arrangement & instrumentation", text: "Dynamic arrangements blending live instrumentation with contemporary digital production." },
-          { title: "Recording, mixing & mastering", text: "High-fidelity vocal tracking, live session capture, and radio-ready mixes engineered for streaming and broadcast." },
-        ],
+        intro: "Professional vocal recording, instrumental recording, studio sessions, vocal editing, sound engineering and audio preparation for digital distribution.",
+      },
+      {
+        title: "Artist Development",
+        image: "core-record-label.jpg",
+        imageAlt: "Gospel artist performing, supported by artist development and management",
+        intro: "Helping artists refine their musical identity, strengthen their performance skills, develop their repertoire and prepare for professional recording, releases and live engagements.",
       },
       {
         title: "Music Project Management",
         image: "core-project-management.jpg",
         imageAlt: "Packed gospel concert audience with raised hands in front of a lit stage",
-        intro: "Great music requires disciplined execution. We remove logistical bottlenecks by applying structured project management to the creative lifecycle.",
-        points: [
-          { title: "Release roadmaps & timelines", text: "Rollout schedules spanning pre-production, asset creation, marketing, and post-release momentum." },
-          { title: "Stakeholder & vendor coordination", text: "Aligning studios, visual directors, designers, distributors, and PR teams to hit every milestone." },
-          { title: "Resource & budget control", text: "Transparent financial tracking and risk management that keep projects on schedule and within budget." },
-        ],
+        intro: "Strategic coordination of music projects, including production planning, recording schedules, budgeting, collaborations, release timelines and creative team management.",
       },
       {
-        title: "Programme Director Services",
+        title: "Live Performance & Musical Direction",
         image: "core-programme-director.jpg",
         imageAlt: "Seyi Israel leading his band on stage",
-        intro: "We bring creative architecture and show-running expertise to live concerts, broadcasts, and special musical initiatives.",
-        points: [
-          { title: "Creative curation & show flow", text: "Setlists, musical transitions, thematic arcs, and pacing that hold an audience from start to finish." },
-          { title: "Rehearsal & musical direction", text: "Leading band rehearsals, vocal arrangements, and technical soundchecks for tight, memorable performances." },
-          { title: "Strategic alignment", text: "Partnering with event hosts, ministries, and sponsors so the music fulfils the vision of every gathering." },
-        ],
+        intro: "Live music production, artist performance coordination, worship and concert support, musical direction, backing vocals and stage preparation.",
+      },
+      {
+        title: "Media Engagement & Promotion",
+        image: "service-media.jpg",
+        imageAlt: "Video crew filming a gospel singer on stage",
+        intro: "Artist publicity, media interviews, promotional campaigns, digital content coordination, music release communication and audience engagement.",
       },
       {
         title: "Event Management",
         image: "core-event-management.jpg",
         imageAlt: "One Sound Gospel concert stage with lighting and a full audience",
-        intro: "From intimate industry showcases to large-scale concerts and gospel music experiences, we manage the entire lifecycle of live event delivery across the UK.",
-        points: [
-          { title: "Planning & venue logistics", text: "Venue sourcing, UK health and safety compliance, technical riders, stage design, and vendor management." },
-          { title: "Live production & show calling", text: "Stage management, sound and lighting coordination, and dedicated artist hospitality." },
-          { title: "Audience experience", text: "Ticketing integration, crowd flow, and post-event reporting that turn attendees into lifelong supporters." },
-        ],
+        intro: "Planning and coordination of music events, gospel concerts, worship gatherings, album launches, artist showcases and live entertainment experiences.",
       },
-    ],
+    ] as { title: string; image: string; imageAlt: string; intro: string; points?: Item[] }[],
   },
   commitment: {
     label: "Our Commitment",

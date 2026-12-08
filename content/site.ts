@@ -75,7 +75,7 @@ export const about = {
   // Client asked (2 Dec) not to mention the founding year/country or a UK expansion date.
   stats: [
     { value: "10M+", label: "Streams & views" },
-    { value: "6", label: "Core services" },
+    { value: "7", label: "Core services" },
     { value: "100", label: "Voice community choir directed" },
   ],
   founder: { name: "Seyi Israel", role: "Founder & CEO · Recording artist, songwriter & producer", href: "/seyi-israel" },

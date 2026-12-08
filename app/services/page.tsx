@@ -23,18 +23,20 @@ export default function ServicesPage() {
           </div>
           <ol className="service-list">
             {p.core.items.map((s, i) => (
-              <li key={s.title} className="service reveal">
+              <li key={s.title} className={`service reveal${s.points?.length ? "" : " service-compact"}`}>
                 <div className="service-head">
                   <span className="service-num">{String(i + 1).padStart(2, "0")}</span>
                   <h3>{s.title}</h3>
                 </div>
                 <div className="service-body">
                   <p className="service-intro">{s.intro}</p>
-                  <ul className="service-points service-points-rich">
-                    {s.points.map((pt) => (
-                      <li key={pt.title}><strong>{pt.title}</strong> {pt.text}</li>
-                    ))}
-                  </ul>
+                  {s.points && s.points.length > 0 && (
+                    <ul className="service-points service-points-rich">
+                      {s.points.map((pt) => (
+                        <li key={pt.title}><strong>{pt.title}</strong> {pt.text}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
                 <Photo file={s.image} alt={s.imageAlt} className="service-photo" />
               </li>
